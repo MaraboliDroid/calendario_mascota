@@ -14,6 +14,8 @@ tmp/
 *.swp
 *~.nib
 local.properties
+.gradle/
+gen/
 .classpath
 .settings/
 .loadpath

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mint">#61D893</color>
+    <color name="mint_dark">#37B872</color>
+    <color name="mint_soft">#9BE8BE</color>
+    <color name="magenta">#E51B5F</color>
+    <color name="purple_nav">#3E334D</color>
+    <color name="screen_bg">#F4F4F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#4F4A55</color>
+    <color name="text_secondary">#8E8893</color>
+    <color name="divider">#E2E0E5</color>
+</resources>
